@@ -223,7 +223,7 @@ The repository uses a smart GitHub Actions workflow ([`deploy.yml`](.github/work
 ## 👤 Author
 
 <div align="center">
-  <p>Architected & Engineered  ❤️ by <b>Eng. Ammar Al-Najjar (م. عمار النجار)</b></p>
+  <p>Architected & Engineered with ❤️ by <b>Eng. Ammar Al-Najjar (م. عمار النجار)</b></p>
 
 <p>
   <a href="mailto:ammaralnggar@gmail.com">
